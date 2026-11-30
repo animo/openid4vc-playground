@@ -3,7 +3,7 @@
   "type": "module",
   "dependencies": {
     "@credo-ts/askar": "0.8.0-alpha-20261103114620",
-    "@credo-ts/core": "0.8.0-alpha-20261103114620",
+    "@credo-ts/core": "0.8.0-pr-3112-20261027123510",
     "@credo-ts/node": "0.8.0-alpha-20261103114620",
     "@credo-ts/openid4vc": "0.8.0-alpha-20261103114620",
     "@openwallet-foundation/askar-nodejs": "^0.7.1",

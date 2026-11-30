@@ -136,8 +136,8 @@ importers:
         specifier: 0.8.0-alpha-20261103114620
         version: 0.8.0-alpha-20261103114620(@openwallet-foundation/askar-shared@0.7.1)(typescript@7.0.2)
       '@credo-ts/core':
-        specifier: 0.8.0-alpha-20261103114620
-        version: 0.8.0-alpha-20261103114620(patch_hash=a11a6e7c0f0174784f815ac43002d795f4564126681c704793d248a7b6259402)(typescript@7.0.2)
+        specifier: 0.8.0-pr-3112-20261027123510
+        version: 0.8.0-pr-3112-20261027123510(typescript@7.0.2)
       '@credo-ts/node':
         specifier: 0.8.0-alpha-20261103114620
         version: 0.8.0-alpha-20261103114620(typescript@7.0.2)
@@ -402,6 +402,9 @@ packages:
   '@credo-ts/core@0.8.0-alpha-20261103114620':
     resolution: {integrity: sha512-XSUfKBaYOiWE25W6HzmkKoDLJMvoLdm7U7PWYJqGZdVNcrCYbgSlSUVLhDDF83Faf+1adOtNYlUMj9P3RWD/8Q==}
 
+  '@credo-ts/core@0.8.0-pr-3112-20261027123510':
+    resolution: {integrity: sha512-8w3xSSaRJ3DYwPGQoPSnL4NrajbE0kG63D3Kk0UkE4vhme1rGfMqTn2Yj5a5+zBu0pky9pQjrb4ibWzh75uQJg==}
+
   '@credo-ts/didcomm@0.8.0-alpha-20261103114620':
     resolution: {integrity: sha512-UQ4qSjUT+ApAu//7TFJLY2OlR+m00qu7urWsLUviWiKY8PeplsMpFI+VShH6ozlJbVprhnQKgXsqLg22H1tmVQ==}
 
@@ -424,6 +427,29 @@ packages:
 
   '@digitalbazaar/vc@7.3.0':
     resolution: {integrity: sha512-liPd4fCQYGXB3aTUY7XNt2A41EGwwdCJdqQvOjXp1ySwLptvifOYA/EvlViJfFgjDeU5DaSEeB+2V1/BY6oMHA==}
+    engines: {node: '>=18'}
+
+  '@digitalcredentials/credentials-v2-context@0.0.1-beta.0':
+    resolution: {integrity: sha512-i0AQXFnMeOqf2uKNBUcnN78mO8L9H91QKMdpDqsgDYzTIKGLnNCOOxbRbrJOimhR+soYO64xn54U8/R7Qx0nyA==}
+    engines: {node: '>=18'}
+
+  '@digitalcredentials/http-client@5.0.4':
+    resolution: {integrity: sha512-TbbfFauhd5fUAcZ/6TDenTuYqkzqdEhxYk1Rqicxcz33B9rzvJcmT+/81KF9DrUXmu6gpoqCranT2UkZftsxZA==}
+    engines: {node: '>=18.0'}
+
+  '@digitalcredentials/jsonld-signatures@12.0.1':
+    resolution: {integrity: sha512-KdyE7Bex+boqKRbvxofRyuI09BD6/8hQGSC5qbrXEmHd0oSLqePqKBM2pu9UZnzjxMZrN9sB3RqHxpijYEFh/w==}
+    engines: {node: '>=18'}
+
+  '@digitalcredentials/jsonld@9.0.0':
+    resolution: {integrity: sha512-lWVpg65xQbi4lvXWs3BezCwPrGDAllFjHwTBUWJCoKsfGzxtxTwbRNXpfhii5psQ2vvpjPXSI+y0uyRNOzr4cw==}
+    engines: {node: '>=14'}
+
+  '@digitalcredentials/open-badges-context@2.1.0':
+    resolution: {integrity: sha512-VK7X5u6OoBFxkyIFplNqUPVbo+8vFSAEoam8tSozpj05KPfcGw41Tp5p9fqMnY38oPfwtZR2yDNSctj/slrE0A==}
+
+  '@digitalcredentials/vc@10.0.2':
+    resolution: {integrity: sha512-Mmts8WtAQmgdrSurQv+SFZNozNgvPzsruWQNIBlmfrlJ7QSyCoO7jybSnq43EuLm3UcqyqSb2mLHwAza310mhw==}
     engines: {node: '>=18'}
 
   '@emnapi/runtime@1.11.3':
@@ -990,14 +1016,23 @@ packages:
   '@owf/cose@0.7.0':
     resolution: {integrity: sha512-A4KV1KUo+/k+WMpmIH8t2a/7cG/yWa9ErtK3HrYZWUcqCmHpIjSD/itzoKDySnHepsBA5W9Wxk+XHoQmLlJs6Q==}
 
+  '@owf/identity-common@0.5.0':
+    resolution: {integrity: sha512-h8lto+C1h6wYLe9HwF3C7NaZyB0wydstmdkgrGrpWhfCyyX+XfBZtIC494reAaj19pQTXIdEsNC91Gheo25T+Q==}
+
   '@owf/identity-common@0.6.2':
     resolution: {integrity: sha512-qTeeMoEujOZzCqh/yW9kKFzDBM5tL9qVTiIgyXrR/XJE1ZohJ0IX8IoEtCinBcrz3sRkcBYTfuaCTNCbH2pY+A==}
 
   '@owf/identity-common@0.7.0':
     resolution: {integrity: sha512-CNRUzoPRx7V0+uMS6+5wMxuvqhlCxlRgTt8ul7ty31Jxy3JwPhcG0EPPdWjaYDpKji5FqoE0WftglS9AC8G4Ag==}
 
+  '@owf/mdoc@0.8.3':
+    resolution: {integrity: sha512-hNakQwZByOaEvrJL3/lv9ld64zcff34T+RpOsoFeFofzLZ1HLpakvIqsybZ4s9AYYEXpR7QkXPvzzNL0041MlA==}
+
   '@owf/mdoc@0.9.3':
     resolution: {integrity: sha512-36ricbgBRbqVlJp26FVSrd7QX2mkqRpCBXuQhTbLEvlN665is2FuI5vJBA26RWlsnX9LVA+gpJQwdTm7ZahnoA==}
+
+  '@owf/token-status-list@0.5.0':
+    resolution: {integrity: sha512-sM3WsYsCdwlUUrRekCOwslIhS8QfBDON/WErUzqHRt0ubgX4IDgLdlJXxOAjmK6LOW4spOSLf02GJIJOrefb4A==}
 
   '@owf/token-status-list@0.6.2':
     resolution: {integrity: sha512-sFDtdPjg4gaKXpWqWiNqOKltPzV5R2QkXuQqrYcIB/nvjfEXeXoEgR6s2LUmCsRipF956y1RP+TEW/dosqeW7w==}
@@ -1874,6 +1909,9 @@ packages:
   caniuse-lite@1.0.30001826:
     resolution: {integrity: sha512-wTB+9tIbLro/BCXwLuNV1meHE4L9dS6dArMDwgYfNBPMYScqClHyGunhkCSDtHhe/69Xl0sHlKgBVZ+fNsYtWA==}
 
+  canonicalize@1.0.8:
+    resolution: {integrity: sha512-0CNTVCLZggSh7bc5VkX5WWPWO+cyZbNd07IHIsSXLia/eAq+r836hgk+8BKoEh7949Mda87VUOitx5OddVj64A==}
+
   canonicalize@2.1.0:
     resolution: {integrity: sha512-F705O3xrsUtgt98j7leetNhTWPe+5S72rlL5O4jA1pKqBVQ/dT1O1D6PFxmSXvc0SUOinWS57DKx0I3CHrXJHQ==}
     hasBin: true
@@ -1940,6 +1978,9 @@ packages:
     resolution: {integrity: sha512-tJtZBBHA6vjIAaF6EnIaq6laBBP9aq/Y3ouVJjEfoHbRBcHBAHYcMh/w8LDrk2PvIMMq8gmopa5D4V8RmbrxGw==}
     engines: {node: '>= 0.10'}
 
+  credentials-context@2.0.0:
+    resolution: {integrity: sha512-/mFKax6FK26KjgV2KW2D4YqKgoJ5DVJpNt87X2Jc9IxT2HBMy7nEIlc+n7pEi+YFFe721XqrvZPd+jbyyBjsvQ==}
+
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
@@ -2004,6 +2045,9 @@ packages:
 
   ec-compression@2.0.0:
     resolution: {integrity: sha512-FxmFasfn5+aTZxwsODAYcuFQalrRkpphWSm56UW3XuT9wyo6z2mW8fjajHortO8xYxYzzoUHqfEf3JJb32zMgw==}
+
+  ed25519-signature-2018-context@1.1.0:
+    resolution: {integrity: sha512-ppDWYMNwwp9bploq0fS4l048vHIq41nWsAbPq6H4mNVx9G/GxW3fwg4Ln0mqctP13MoEpREK7Biz8TbVVdYXqA==}
 
   ee-first@1.1.1:
     resolution: {integrity: sha512-WMwm9LhRUo+WUaRN+vRuETqG89IgZphVSNkdFgeb6sS/E4OrDIN7t48CAewSHXc6C8lefD8KKfr5vY61brQlow==}
@@ -2074,6 +2118,9 @@ packages:
 
   fast-levenshtein@2.0.6:
     resolution: {integrity: sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==}
+
+  fast-text-encoding@1.0.6:
+    resolution: {integrity: sha512-VhXlQgj9ioXCqGstD37E/HBeqEGV/qOD/kmbVG8h5xKBYvM1L3lR1Zn4555cQ8GkYbJa8aJSipLPndE1k6zK2w==}
 
   fast-uri@3.1.9:
     resolution: {integrity: sha512-hS/0Wt3Ya043oKXs0sIxrMpKQITXhMLIrVAKKXi4gozGC9v7YRWVnXIZzjNPTO02M9BdxLCWqK1yRXgNziVyJQ==}
@@ -2493,6 +2540,10 @@ packages:
   raw-body@3.0.2:
     resolution: {integrity: sha512-K5zQjDllxWkf7Z5xJdV0/B0WTNqx6vxG70zJE4N0kBs4LovmEYWJzQGxC9bS9RAKu3bgM40lrd5zoLJ12MQ5BA==}
     engines: {node: '>= 0.10'}
+
+  rdf-canonize@3.4.0:
+    resolution: {integrity: sha512-fUeWjrkOO0t1rg7B2fdyDTvngj+9RlUyL92vOdiB7c0FPguWVsniIMjEtHH+meLBO9rzkUlUzBVXgWrjI8P9LA==}
+    engines: {node: '>=12'}
 
   rdf-canonize@5.0.0:
     resolution: {integrity: sha512-g8OUrgMXAR9ys/ZuJVfBr05sPPoMA7nHIVs8VEvg9QwM5W4GR2qSFEEHjsyHF1eWlBaf8Ev40WNjQFQ+nJTO3w==}
@@ -2980,6 +3031,53 @@ snapshots:
       - supports-color
       - typescript
 
+  '@credo-ts/core@0.8.0-pr-3112-20261027123510(typescript@7.0.2)':
+    dependencies:
+      '@animo-id/pex': 6.1.1
+      '@astronautlabs/jsonpath': 1.1.2
+      '@digitalcredentials/jsonld': 9.0.0
+      '@digitalcredentials/jsonld-signatures': 12.0.1
+      '@digitalcredentials/vc': 10.0.2
+      '@multiformats/base-x': 4.0.1
+      '@noble/curves': 2.4.0
+      '@noble/hashes': 2.4.0
+      '@owf/cose': 0.7.0
+      '@owf/mdoc': 0.8.3
+      '@owf/token-status-list': 0.5.0
+      '@peculiar/asn1-ecc': 2.6.1
+      '@peculiar/asn1-rsa': 2.6.1
+      '@peculiar/asn1-schema': 2.6.0
+      '@peculiar/asn1-x509': 2.6.1
+      '@peculiar/x509': 2.0.0
+      '@scure/base': 2.4.0
+      '@sd-jwt/core': 0.23.2
+      '@sd-jwt/sd-jwt-vc': 0.23.2
+      '@sphereon/pex-models': 2.3.2
+      '@sphereon/ssi-types': 0.40.1(typescript@7.0.2)
+      '@stablelib/ed25519': 2.1.1
+      '@types/events': 3.0.3
+      '@types/ws': 8.18.2
+      '@verifiables/request-converter': 0.2.0(dcql@4.0.1(typescript@7.0.2))
+      class-transformer: 0.5.1
+      class-validator: 0.14.4
+      dcql: 4.0.1(typescript@7.0.2)
+      did-resolver: 6.0.0
+      ec-compression: 2.0.0
+      json-canonicalize: 3.0.1
+      lru_map: 0.4.1
+      object-inspect: 1.13.4
+      reflect-metadata: 0.2.2
+      rxjs: 7.8.2
+      tsyringe: 4.10.0
+      uuid: 14.0.3
+      varint: 6.0.0
+      web-did-resolver: 3.2.0
+      webcrypto-core: 1.9.2
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - supports-color
+      - typescript
+
   '@credo-ts/didcomm@0.8.0-alpha-20261103114620(typescript@7.0.2)':
     dependencies:
       '@credo-ts/core': 0.8.0-alpha-20261103114620(patch_hash=a11a6e7c0f0174784f815ac43002d795f4564126681c704793d248a7b6259402)(typescript@7.0.2)
@@ -3040,6 +3138,38 @@ snapshots:
       '@digitalbazaar/credentials-context': 3.2.0
       jsonld: 9.0.0
       jsonld-signatures: 11.6.0
+
+  '@digitalcredentials/credentials-v2-context@0.0.1-beta.0': {}
+
+  '@digitalcredentials/http-client@5.0.4':
+    dependencies:
+      ky: 1.14.3
+      undici: 6.29.1
+
+  '@digitalcredentials/jsonld-signatures@12.0.1':
+    dependencies:
+      '@digitalbazaar/security-context': 1.0.1
+      '@digitalcredentials/jsonld': 9.0.0
+      fast-text-encoding: 1.0.6
+      serialize-error: 8.1.0
+
+  '@digitalcredentials/jsonld@9.0.0':
+    dependencies:
+      '@digitalcredentials/http-client': 5.0.4
+      canonicalize: 1.0.8
+      lru-cache: 6.0.0
+      rdf-canonize: 3.4.0
+
+  '@digitalcredentials/open-badges-context@2.1.0': {}
+
+  '@digitalcredentials/vc@10.0.2':
+    dependencies:
+      '@digitalcredentials/credentials-v2-context': 0.0.1-beta.0
+      '@digitalcredentials/jsonld': 9.0.0
+      '@digitalcredentials/jsonld-signatures': 12.0.1
+      '@digitalcredentials/open-badges-context': 2.1.0
+      credentials-context: 2.0.0
+      ed25519-signature-2018-context: 1.1.0
 
   '@emnapi/runtime@1.11.3':
     dependencies:
@@ -3423,9 +3553,18 @@ snapshots:
       zod: 4.6.7
       zod-validation-error: 5.0.0(zod@4.6.7)
 
+  '@owf/identity-common@0.5.0': {}
+
   '@owf/identity-common@0.6.2': {}
 
   '@owf/identity-common@0.7.0': {}
+
+  '@owf/mdoc@0.8.3':
+    dependencies:
+      '@owf/cose': 0.7.0
+      '@owf/identity-common': 0.5.0
+      '@owf/token-status-list': 0.5.0
+      zod: 4.6.7
 
   '@owf/mdoc@0.9.3':
     dependencies:
@@ -3433,6 +3572,14 @@ snapshots:
       '@owf/identity-common': 0.7.0
       '@owf/token-status-list': 0.7.0
       '@owf/x509': 0.7.0
+      zod: 4.6.7
+
+  '@owf/token-status-list@0.5.0':
+    dependencies:
+      '@owf/cose': 0.7.0
+      '@owf/identity-common': 0.5.0
+      cbor-x: 1.6.9
+      pako: 3.0.3
       zod: 4.6.7
 
   '@owf/token-status-list@0.6.2':
@@ -4351,6 +4498,8 @@ snapshots:
 
   caniuse-lite@1.0.30001826: {}
 
+  canonicalize@1.0.8: {}
+
   canonicalize@2.1.0: {}
 
   cbor-extract@2.2.3:
@@ -4411,6 +4560,8 @@ snapshots:
       object-assign: 4.1.1
       vary: 1.1.2
 
+  credentials-context@2.0.0: {}
+
   csstype@3.2.4: {}
 
   dcql@1.0.1(typescript@7.0.2):
@@ -4458,6 +4609,8 @@ snapshots:
       gopd: 1.2.0
 
   ec-compression@2.0.0: {}
+
+  ed25519-signature-2018-context@1.1.0: {}
 
   ee-first@1.1.1: {}
 
@@ -4564,6 +4717,8 @@ snapshots:
   fast-deep-equal@3.1.3: {}
 
   fast-levenshtein@2.0.6: {}
+
+  fast-text-encoding@1.0.6: {}
 
   fast-uri@3.1.9: {}
 
@@ -4979,6 +5134,10 @@ snapshots:
       http-errors: 2.0.1
       iconv-lite: 0.7.3
       unpipe: 1.0.0
+
+  rdf-canonize@3.4.0:
+    dependencies:
+      setimmediate: 1.0.5
 
   rdf-canonize@5.0.0:
     dependencies:
