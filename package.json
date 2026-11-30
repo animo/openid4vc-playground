@@ -5,7 +5,7 @@
     "style:fix": "biome check --write --unsafe ."
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8"
+    "@biomejs/biome": "2.6.9"
   },
   "packageManager": "pnpm@12.3.4"
 }
