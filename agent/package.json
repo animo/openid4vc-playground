@@ -8,19 +8,19 @@
     "@credo-ts/openid4vc": "0.8.0-alpha-20261103114620",
     "@openwallet-foundation/askar-nodejs": "^0.7.1",
     "@openwallet-foundation/askar-shared": "^0.7.1",
-    "@owf/mdoc": "^0.9.3",
+    "@owf/mdoc": "^0.11.0",
     "@peculiar/x509": "^2.0.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "oidc-provider": "^9.15.0",
+    "oidc-provider": "^9.16.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^24.13.4",
-    "@types/oidc-provider": "^9.13.1",
+    "@types/oidc-provider": "^9.15.0",
     "tsx": "^4.23.15",
     "typescript": "~7.0.2"
   },
